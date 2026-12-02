@@ -1,0 +1,38 @@
+[
+  {
+    "id": "default",
+    "name": "通用默认",
+    "desc": "生活科普与日常口语，最稳的通用起步模板",
+    "file": "list_zh.json"
+  },
+  {
+    "id": "auto",
+    "name": "汽车科普",
+    "desc": "发动机热效率、底盘看车、中英代号与黄金 3 秒钩子",
+    "file": "lists/auto.json"
+  },
+  {
+    "id": "knowledge",
+    "name": "知识付费",
+    "desc": "方法论拆解、痛点共鸣、学员改变故事与 SOP/ROI",
+    "file": "lists/knowledge.json"
+  },
+  {
+    "id": "tech",
+    "name": "科技数码",
+    "desc": "芯片与高刷原理、真机吐槽、硬件规格与新品开场",
+    "file": "lists/tech.json"
+  },
+  {
+    "id": "business",
+    "name": "商业财经",
+    "desc": "商业逻辑拆解、消费观察、企业案例与 GMV/IPO 数据",
+    "file": "lists/business.json"
+  },
+  {
+    "id": "ecommerce",
+    "name": "好物带货",
+    "desc": "核心卖点讲解、闺蜜/车友安利、场景痛点与爆款开场",
+    "file": "lists/ecommerce.json"
+  }
+]
